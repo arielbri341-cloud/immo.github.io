@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agence Immobilière - Accueil</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+</head>
+<body class="bg-gray-100 text-gray-800">
+  <!-- Header -->
+  <header class="bg-white shadow-md fixed w-full top-0 left-0 z-50">
+    <div class="max-w-7xl mx-auto flex items-center justify-between p-4">
+      <h1 class="text-2xl font-bold text-blue-600">Immobilier Prestige</h1>
+      <nav class="space-x-6 hidden md:block">
+        <a href="#accueil" class="hover:text-blue-600">Accueil</a>
+        <a href="#biens" class="hover:text-blue-600">Nos biens</a>
+        <a href="#services" class="hover:text-blue-600">Services</a>
+        <a href="#contact" class="hover:text-blue-600">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="accueil" class="h-screen bg-cover bg-center flex items-center justify-center" style="background-image: url('https://images.unsplash.com/photo-1568605114967-8130f3a36994?auto=format&fit=crop&w=1600&q=60');">
+    <div class="bg-black bg-opacity-50 p-8 rounded-xl text-white text-center max-w-2xl">
+      <h2 class="text-4xl md:text-5xl font-bold mb-4">Trouvez la maison de vos rêves</h2>
+      <p class="mb-6 text-lg">Découvrez des biens d’exception sélectionnés pour vous</p>
+      <a href="#biens" class="bg-blue-600 hover:bg-blue-700 px-6 py-3 rounded-lg font-semibold">Voir les biens</a>
+    </div>
+  </section>
+
+  <!-- Biens -->
+  <section id="biens" class="py-20 max-w-7xl mx-auto px-4">
+    <h3 class="text-3xl font-bold text-center mb-12">Nos biens immobiliers</h3>
+
+    <div class="grid md:grid-cols-3 gap-10">
+      <!-- Card 1 -->
+      <div class="bg-white rounded-2xl shadow-lg overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1572120360610-d971b9d7767c?auto=format&fit=crop&w=800&q=60" class="w-full h-56 object-cover" />
+        <div class="p-6">
+          <h4 class="text-xl font-bold mb-2">Villa Moderne</h4>
+          <p class="text-gray-600 mb-4">4 chambres · Piscine · Abidjan</p>
+          <p class="text-blue-600 font-semibold text-lg">550 000 000 FCFA</p>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="bg-white rounded-2xl shadow-lg overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1507089947368-19c1da9775ae?auto=format&fit=crop&w=800&q=60" class="w-full h-56 object-cover" />
+        <div class="p-6">
+          <h4 class="text-xl font-bold mb-2">Appartement Haut Standing</h4>
+          <p class="text-gray-600 mb-4">3 chambres · Cocody</p>
+          <p class="text-blue-600 font-semibold text-lg">230 000 000 FCFA</p>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="bg-white rounded-2xl shadow-lg overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=800&q=60" class="w-full h-56 object-cover" />
+        <div class="p-6">
+          <h4 class="text-xl font-bold mb-2">Duplex de Luxe</h4>
+          <p class="text-gray-600 mb-4">5 chambres · Riviera</p>
+          <p class="text-blue-600 font-semibold text-lg">680 000 000 FCFA</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="py-20 bg-blue-50">
+    <div class="max-w-7xl mx-auto px-4">
+      <h3 class="text-3xl font-bold text-center mb-12">Nos Services</h3>
+      <div class="grid md:grid-cols-3 gap-10">
+        <div class="bg-white p-8 rounded-2xl shadow-md text-center">
+          <h4 class="text-xl font-bold mb-3">Achat & Vente</h4>
+          <p class="text-gray-600">Nous vous accompagnons pour trouver ou vendre votre bien rapidement.</p>
+        </div>
+        <div class="bg-white p-8 rounded-2xl shadow-md text-center">
+          <h4 class="text-xl font-bold mb-3">Location</h4>
+          <p class="text-gray-600">De nombreux appartements et maisons disponibles à la location.</p>
+        </div>
+        <div class="bg-white p-8 rounded-2xl shadow-md text-center">
+          <h4 class="text-xl font-bold mb-3">Conseils & Expertise</h4>
+          <p class="text-gray-600">Une équipe professionnelle pour vous conseiller sur vos projets.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-20 max-w-4xl mx-auto px-4">
+    <h3 class="text-3xl font-bold text-center mb-12">Contactez-nous</h3>
+    <form class="bg-white p-8 rounded-2xl shadow-lg space-y-6">
+      <input type="text" placeholder="Votre nom" class="w-full border p-3 rounded-lg" />
+      <input type="email" placeholder="Votre email" class="w-full border p-3 rounded-lg" />
+      <textarea placeholder="Votre message" class="w-full border p-3 rounded-lg h-32"></textarea>
+      <button class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-lg w-full font-semibold">Envoyer</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-white text-center py-6 mt-10">
+    <p>&copy; 2025 Immobilier Prestige — Tous droits réservés.</p>
+  </footer>
+</body>
+</html>
